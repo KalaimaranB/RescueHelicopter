@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Key Assets/Scenes/IntroScene.unity
+    guid: f1aeb156f78174183bc8480d14b47b74
+  - enabled: 1
+    path: Assets/Key Assets/Scenes/LevelSelect.unity
+    guid: 692dece1478274c818c82e461e0e66f2
+  - enabled: 1
+    path: Assets/Key Assets/Scenes/Levels/Tutorial.unity
+    guid: c9de5a37748634b538200d708f088f39
+  - enabled: 1
+    path: Assets/Key Assets/Scenes/Levels/Level 1.unity
+    guid: b56d0681f8a74405f8b3f72bfb188e59
+  - enabled: 1
+    path: Assets/Key Assets/Scenes/Levels/Level 2.unity
+    guid: 08d007ab723394765b5561cf29ca9d08
+  - enabled: 1
+    path: Assets/Key Assets/Scenes/Levels/Level 3.unity
+    guid: 9e0b915f7142040edaf930e1041f5633
+  - enabled: 1
+    path: Assets/Key Assets/Scenes/LoseScene.unity
+    guid: 7e1d4720bfd0b48bcb8780f2c5bab585
+  - enabled: 1
+    path: Assets/Key Assets/Scenes/WinScene.unity
+    guid: 91469c1eaeda64006ae915d3cae84db9
+  - enabled: 1
+    path: Assets/Key Assets/Scenes/UpgradeScene.unity
+    guid: c7a30f301596848f39e03072a4805995
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
